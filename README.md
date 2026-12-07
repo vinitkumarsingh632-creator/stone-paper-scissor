@@ -6,7 +6,7 @@
 
 ## About
 
-This is a simple stone paper scissor game built in godot, this is my first project every which I have built in godot. I have learned lots of things through this simple projects.
+This is a simple stone paper scissor game built in godot, this is my first project ever which I have built in godot. I have learned lots of things through this simple projects.
 
 ## How to use
 
